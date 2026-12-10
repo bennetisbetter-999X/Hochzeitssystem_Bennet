@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="de">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hochzeitssystem_Bennet</title><link rel="stylesheet" href="app.css"><link rel="stylesheet" href="post.css"><script defer src="app.js"></script><script defer src="post.js"></script></head>
+<body>
+<main id="panel" hidden aria-labelledby="heading">
+  <header><span id="brand" class="brand"></span><button id="close" type="button" class="icon" aria-label="Schließen" title="Schließen · Esc">×</button></header>
+  <div class="content">
+    <p id="kicker" class="kicker"></p>
+    <h1 id="heading" tabindex="-1"></h1>
+    <p id="lead" class="lead" hidden></p>
+    <div id="body"></div>
+    <div id="time" class="time" hidden><span>Zeit übrig</span><strong id="clock"></strong></div>
+    <p id="error" class="error" role="alert" hidden>Aktion fehlgeschlagen.</p>
+  </div>
+</main>
+<aside id="toast" class="toast" role="status" hidden><span>Standesamt</span><p id="toast-text"></p></aside>
+
+<aside id="state-post" aria-live="polite" aria-atomic="true" aria-labelledby="state-post-title" hidden>
+  <strong id="state-post-title">Standesamt San Andreas</strong>
+  <p id="state-post-text"></p>
+</aside>
+</body></html>

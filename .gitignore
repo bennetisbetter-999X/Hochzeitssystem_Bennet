@@ -1,0 +1,14 @@
+# Laufzeitdaten / Zugangsdaten nicht einchecken
+weddings.json
+weddings*.json*
+.env
+.env.*
+*.cfg
+*.sqlite*
+*.db
+*.log
+*.zip
+*.mp4
+node_modules/
+txData/
+cache/

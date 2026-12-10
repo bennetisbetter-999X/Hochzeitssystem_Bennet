@@ -1,0 +1,10 @@
+#state-post {
+  position:fixed; right:clamp(.65rem,2.1vw,2rem); bottom:clamp(.65rem,3vh,1.8rem);
+  z-index:5; width:min(calc(100vw - 1.3rem),22rem);
+  padding:.66rem .82rem .72rem;
+  color:var(--text); background:var(--surface); border:1px solid var(--line); border-top:2px solid #9a84d1;
+  border-radius:6px; box-shadow:0 9px 24px #0005;
+  pointer-events:none; user-select:none;
+}
+#state-post-title { color:var(--muted); font-size:.81rem; font-weight:600; }
+#state-post-text { margin:.18rem 0 0; font-size:.94rem; overflow-wrap:anywhere; }

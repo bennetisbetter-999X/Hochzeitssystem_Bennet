@@ -1,0 +1,10 @@
+fx_version 'cerulean'
+game 'gta5'
+description 'Hochzeitssystem_Bennet'
+version '0.6.9'
+shared_script 'config.lua'
+dependencies {'/onesync','es_extended','oxmysql'}
+ui_page 'web/index.html'
+files {'web/index.html','web/app.css','web/app.js','web/post.css','web/post.js','web/certificate-skyline.png','web/certificate-klassisch.png','web/certificate-gold.png','web/certificate-blueten.png','web/certificate-rosen.png','web/assets/*.webp','web/assets/*.woff2'}
+server_scripts {'@oxmysql/lib/MySQL.lua','persistence_server.lua','server.lua'}
+client_scripts {'presentation_client.lua','client.lua','venue_client.lua'}
